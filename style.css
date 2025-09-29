@@ -1,0 +1,181 @@
+  .h-icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 5px;
+    }
+    .hover:hover {
+      transform: scale(1.1);
+      transition: 0.3s;
+      background-color: #e0613a;
+      border-radius: 50%;
+    }
+    #mainNav ul li a:hover{
+      color: #e0613a;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    .heading {
+      position: absolute;
+      top: 30%;
+      left: 22%;
+      font-size: clamp(1.5rem, 4vw, 3rem);
+      font-weight: bold;
+      color: white;
+    }
+    .canada {
+      position: absolute;
+      top: 26%;
+      left: 22%;
+      background-color:white;
+    }
+
+     body {
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+        margin: 0;
+        padding: 0;
+    }
+
+    .stats-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 40px;
+        padding: 40px;
+    }
+
+/* Background with image instead of color */
+.video-section {
+    position: relative;
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('./assets/images/video-bg.jpg') center/cover no-repeat;
+}
+
+/* Text styling */
+.video-text {
+    color: white;
+    margin-bottom: 30px;
+}
+
+.video-text .label {
+    color: #ff4d4d;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.video-text h2 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Thumbnail styling */
+.video-thumbnail {
+    position: relative;
+    display: inline-block;
+    max-width: 800px;
+    width: 100%;
+}
+
+.video-thumbnail img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Play Button */
+.play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.play-btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-40%, -50%);
+    width: 0;
+    height: 0;
+    border-left: 18px solid red;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+}
+/* shedule a visit hover effect */
+.btnhover:hover{
+    background-color: #f24d1d !important;
+}
+/* Responsive */
+@media (max-width: 768px) {
+    .video-text h2 {
+        font-size: 1.5rem;
+    }
+    .play-btn {
+        width: 50px;
+        height: 50px;
+    }
+    .play-btn::after {
+        border-left: 14px solid red;
+        border-top: 8px solid transparent;
+        border-bottom: 8px solid transparent;
+    }
+}
+
+    .number {
+        color: #f24d1d;
+        font-size: 2rem;
+        font-weight: bold;
+        margin-right: 10px;
+    }
+
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+        .stats-container {
+            gap: 20px;
+        }
+        .card {
+            padding: 15px 20px;
+            min-width: 180px;
+        }
+        .circle {
+            width: 40px;
+            height: 40px;
+        }
+    }
+
+    .best-deal-section {
+  background: #fff;
+}
+
+.best-deal-section .btn-group .btn {
+  border-radius: 5px;
+  margin-left: 5px;
+}
+
+.best-deal-section img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 992px) {
+  .best-deal-section .btn-group {
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .best-deal-section h2 {
+    font-size: 1.5rem;
+  }
+}

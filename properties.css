@@ -1,0 +1,39 @@
+.h-icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 5px;
+    }
+    .hover:hover {
+      transform: scale(1.1);
+      transition: 0.3s;
+      background-color: #e0613a;
+      border-radius: 50%;
+    }
+    #mainNav ul li a:hover{
+      color: #e0613a;
+    }
+
+  /* Prevent horizontal overflow */
+  html, body {
+    overflow-x: hidden;
+  }
+
+  /* Make sure images never overflow */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  /* shedule a visit hover effect */
+.btnhover:hover{
+    background-color: #f24d1d !important;
+}
+
+  /* Ensure no extra margins on rows without containers */
+  .row {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .pagenav:hover{
+    background-color: #e0613a !important;
+  }
+
